@@ -38,7 +38,7 @@ class AmazonJp(Metadata):
                'Upgrade-Insecure-Requests': '1',
                'Alt-Used' : 'www.amazon.co.jp',
                'Priority' : 'u=0, i',
-               'accept-encoding': 'gzip, deflate, br, zstd',
+               'accept-encoding': 'gzip, deflate',
                'accept-language': 'ja-JP,ja;q=0.9'}
     session = requests.Session()
     session.headers=headers
