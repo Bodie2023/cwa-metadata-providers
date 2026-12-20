@@ -1,4 +1,227 @@
 {
   "schema": 1,
-  "providers": []
+  "providers": [
+    {
+      "id": "amazon_fr",
+      "name": "Amazon.fr",
+      "description": "French Amazon store, with Place des Libraires as fallback. Built into CWA before 5.0.",
+      "languages": [
+        "fr"
+      ],
+      "regions": [
+        "FR"
+      ],
+      "author": "Calibre-Web Automated contributors",
+      "homepage": "https://www.amazon.fr",
+      "version": "1.0.0",
+      "api_version": 1,
+      "min_cwa": "5.0.0",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/573fde3d6745ce7cebc16587da3504363408cba7/providers/amazon_fr/provider.py",
+      "sha256": "d531a75899b586f7055c769eaeb89a91834fc6aab2a4158a90e74a1de06463c8",
+      "broken": false,
+      "broken_reason": ""
+    },
+    {
+      "id": "amazonjp",
+      "name": "AmazonJp",
+      "description": "Japanese Amazon store (amazon.co.jp). Built into CWA before 5.0.",
+      "languages": [
+        "ja"
+      ],
+      "regions": [
+        "JP"
+      ],
+      "author": "Calibre-Web Automated contributors",
+      "homepage": "https://www.amazon.co.jp",
+      "version": "1.0.0",
+      "api_version": 1,
+      "min_cwa": "5.0.0",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/573fde3d6745ce7cebc16587da3504363408cba7/providers/amazonjp/provider.py",
+      "sha256": "7853118958798d8ab31dfec47366449364d32279df606c9d1bd4d7cf28aabee9",
+      "broken": false,
+      "broken_reason": ""
+    },
+    {
+      "id": "bnf",
+      "name": "BnF (Bibliothèque nationale de France)",
+      "description": "French national library catalogue. Built into CWA before 5.0.",
+      "languages": [
+        "fr"
+      ],
+      "regions": [
+        "FR"
+      ],
+      "author": "Calibre-Web Automated contributors",
+      "homepage": "https://catalogue.bnf.fr",
+      "version": "1.0.0",
+      "api_version": 1,
+      "min_cwa": "5.0.0",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/573fde3d6745ce7cebc16587da3504363408cba7/providers/bnf/provider.py",
+      "sha256": "21fb75a43a712654df145b884e5f83ab4bb1002f81d1674322ab106b5e85c8ff",
+      "broken": false,
+      "broken_reason": ""
+    },
+    {
+      "id": "databazeknih",
+      "name": "Databáze Knih",
+      "description": "Czech book database. Built into CWA before 5.0.",
+      "languages": [
+        "cs"
+      ],
+      "regions": [
+        "CZ"
+      ],
+      "author": "Calibre-Web Automated contributors",
+      "homepage": "https://www.databazeknih.cz",
+      "version": "1.0.0",
+      "api_version": 1,
+      "min_cwa": "5.0.0",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/573fde3d6745ce7cebc16587da3504363408cba7/providers/databazeknih/provider.py",
+      "sha256": "c153065bd0cb121811831b6cc53e9274d921d72093b55978336ae0348bc4fd32",
+      "broken": false,
+      "broken_reason": ""
+    },
+    {
+      "id": "dnb",
+      "name": "Deutsche Nationalbibliothek",
+      "description": "German national library catalogue (SRU). Built into CWA before 5.0.",
+      "languages": [
+        "de"
+      ],
+      "regions": [
+        "DE",
+        "AT",
+        "CH"
+      ],
+      "author": "Calibre-Web Automated contributors",
+      "homepage": "https://www.dnb.de",
+      "version": "1.0.0",
+      "api_version": 1,
+      "min_cwa": "5.0.0",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/573fde3d6745ce7cebc16587da3504363408cba7/providers/dnb/provider.py",
+      "sha256": "c06f86999568082f9a56ca7f2baa28bc26ce9b1042c3f2dee99c48db432bb5aa",
+      "broken": false,
+      "broken_reason": ""
+    },
+    {
+      "id": "douban",
+      "name": "豆瓣",
+      "description": "Douban, Chinese book database. Built into CWA before 5.0.",
+      "languages": [
+        "zh"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "author": "Calibre-Web Automated contributors",
+      "homepage": "https://book.douban.com",
+      "version": "1.0.0",
+      "api_version": 1,
+      "min_cwa": "5.0.0",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/573fde3d6745ce7cebc16587da3504363408cba7/providers/douban/provider.py",
+      "sha256": "33879b1f4b269364ce09594e634854e4896d172da12f2558995bf59a72b6c2d2",
+      "broken": false,
+      "broken_reason": ""
+    },
+    {
+      "id": "leslibraires",
+      "name": "Leslibraires.fr",
+      "description": "French independent bookshops. Built into CWA before 5.0.",
+      "languages": [
+        "fr"
+      ],
+      "regions": [
+        "FR"
+      ],
+      "author": "Calibre-Web Automated contributors",
+      "homepage": "https://www.leslibraires.fr",
+      "version": "1.0.0",
+      "api_version": 1,
+      "min_cwa": "5.0.0",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/573fde3d6745ce7cebc16587da3504363408cba7/providers/leslibraires/provider.py",
+      "sha256": "0c9fece3c37ab719e2dd34db8b22bc6f0fbec8e8bd146e84485e7ee32e0ff407",
+      "broken": false,
+      "broken_reason": ""
+    },
+    {
+      "id": "leslibraires_ca",
+      "name": "Leslibraires.ca",
+      "description": "Quebec independent bookshops. Built into CWA before 5.0.",
+      "languages": [
+        "fr"
+      ],
+      "regions": [
+        "CA"
+      ],
+      "author": "Calibre-Web Automated contributors",
+      "homepage": "https://www.leslibraires.ca",
+      "version": "1.0.0",
+      "api_version": 1,
+      "min_cwa": "5.0.0",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/573fde3d6745ce7cebc16587da3504363408cba7/providers/leslibraires_ca/provider.py",
+      "sha256": "0ebae99109cb547d0ecc15234f4e5a572e43fc9a028b89ae33033210a866fe39",
+      "broken": false,
+      "broken_reason": ""
+    },
+    {
+      "id": "litres",
+      "name": "Litres",
+      "description": "Russian ebook store. Built into CWA before 5.0.",
+      "languages": [
+        "ru"
+      ],
+      "regions": [
+        "RU"
+      ],
+      "author": "Calibre-Web Automated contributors",
+      "homepage": "https://www.litres.ru",
+      "version": "1.0.0",
+      "api_version": 1,
+      "min_cwa": "5.0.0",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/573fde3d6745ce7cebc16587da3504363408cba7/providers/litres/provider.py",
+      "sha256": "27229e518f71d5519a963cd57e3c535c9634eba8849e04cb20bf4a93716340e0",
+      "broken": false,
+      "broken_reason": ""
+    },
+    {
+      "id": "lubimyczytac",
+      "name": "LubimyCzytac.pl",
+      "description": "Polish book community. Built into CWA before 5.0.",
+      "languages": [
+        "pl"
+      ],
+      "regions": [
+        "PL"
+      ],
+      "author": "Calibre-Web Automated contributors",
+      "homepage": "https://lubimyczytac.pl",
+      "version": "1.0.0",
+      "api_version": 1,
+      "min_cwa": "5.0.0",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/573fde3d6745ce7cebc16587da3504363408cba7/providers/lubimyczytac/provider.py",
+      "sha256": "fd4d078246f484ddfa47186ac8b58c631d293fe4f510d7233353f4041995680d",
+      "broken": false,
+      "broken_reason": ""
+    },
+    {
+      "id": "placedeslibraires",
+      "name": "Place des Libraires",
+      "description": "French bookshop network. Built into CWA before 5.0.",
+      "languages": [
+        "fr"
+      ],
+      "regions": [
+        "FR"
+      ],
+      "author": "Calibre-Web Automated contributors",
+      "homepage": "https://www.placedeslibraires.fr",
+      "version": "1.0.0",
+      "api_version": 1,
+      "min_cwa": "5.0.0",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/573fde3d6745ce7cebc16587da3504363408cba7/providers/placedeslibraires/provider.py",
+      "sha256": "411a21420dfc67e6ef08ca399bda0cf233a1ee70ac2e569513f2977a916b8a61",
+      "broken": false,
+      "broken_reason": ""
+    }
+  ]
 }
