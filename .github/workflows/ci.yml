@@ -1,0 +1,41 @@
+name: Providers
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: CWA's Metadata class
+        run: |
+          git clone --depth 1 https://github.com/crocodilestick/Calibre-Web-Automated /tmp/cwa
+          scripts/make_stub.sh /tmp/cwa /tmp/stub
+      - run: pip install requests lxml beautifulsoup4 python-dateutil pytest requests-mock
+      - name: Validate providers
+        run: PYTHONPATH=/tmp/stub python scripts/build_index.py --check
+      - name: Recorded-response tests
+        run: |
+          for d in providers/*/; do
+            PYTHONPATH=/tmp/stub:$d python -m pytest -q "$d" || exit 1
+          done
+      - name: Publish index.json
+        if: github.event_name == 'push'
+        run: |
+          PYTHONPATH=/tmp/stub python scripts/build_index.py --commit "$GITHUB_SHA"
+          if ! git diff --quiet -- index.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add index.json
+            git commit -m "Update index.json [skip ci]"
+            git push
+          fi
