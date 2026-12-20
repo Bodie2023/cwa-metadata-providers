@@ -1,0 +1,14 @@
+import requests_mock as rm
+
+from provider import Douban
+
+
+def test_identity():
+    assert Douban.__id__ == "douban"
+
+
+def test_no_results_page_gives_no_records(requests_mock):
+    """A store that finds nothing (empty page, empty JSON) must not raise."""
+    requests_mock.register_uri(rm.ANY, rm.ANY, text="<html><body></body></html>", headers={"Content-Type": "text/html"})
+    records = Douban().search("zzqx no such book 000", "", "en")
+    assert not records

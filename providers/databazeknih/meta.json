@@ -1,0 +1,15 @@
+{
+  "name": "Databáze Knih",
+  "description": "Czech book database. Built into CWA before 5.0.",
+  "languages": [
+    "cs"
+  ],
+  "regions": [
+    "CZ"
+  ],
+  "author": "Calibre-Web Automated contributors",
+  "homepage": "https://www.databazeknih.cz",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_cwa": "5.0.0"
+}

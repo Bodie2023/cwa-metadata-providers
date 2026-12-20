@@ -21,7 +21,12 @@ REPO = os.environ.get("GITHUB_REPOSITORY", "crocodilestick/cwa-metadata-provider
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ID_RE = re.compile(r"^[a-z][a-z0-9_]{1,39}$")
 REQUIRED = {"name": str, "description": str, "version": str, "author": str}
-ALLOWED_IMPORTS = {"requests", "lxml", "bs4", "dateutil", "cps"}
+# Third-party packages every CWA install has, plus CWA itself.
+ALLOWED_IMPORTS = {"requests", "urllib3", "lxml", "bs4", "dateutil", "html2text", "markdown2", "flask_babel",
+                   "chardet", "cchardet", "cps"}
+# The only CWA modules a provider may import: the rest of CWA can change without notice.
+ALLOWED_CPS = {"cps", "cps.logger", "cps.constants", "cps.isoLanguages", "cps.services.Metadata",
+               "cps.services.bookshop_metadata"}
 
 
 def stdlib_names():
@@ -38,7 +43,12 @@ def check_imports(path, errors):
             names = [a.name for a in node.names]
         elif isinstance(node, ast.ImportFrom) and node.level == 0 and node.module:
             names = [node.module]
+        if isinstance(node, ast.ImportFrom) and node.module == "cps":
+            names = [f"cps.{a.name}" for a in node.names]
         for n in names:
+            if n.split(".")[0] == "cps" and n not in ALLOWED_CPS:
+                errors.append(f"{path}: imports {n}; providers may only use {', '.join(sorted(ALLOWED_CPS - {'cps'}))}")
+                continue
             if n.split(".")[0] not in allowed:
                 errors.append(f"{path}: imports {n}, which CWA doesn't ship")
 

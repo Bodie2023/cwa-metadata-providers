@@ -1,0 +1,15 @@
+{
+  "name": "豆瓣",
+  "description": "Douban, Chinese book database. Built into CWA before 5.0.",
+  "languages": [
+    "zh"
+  ],
+  "regions": [
+    "CN"
+  ],
+  "author": "Calibre-Web Automated contributors",
+  "homepage": "https://book.douban.com",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_cwa": "5.0.0"
+}

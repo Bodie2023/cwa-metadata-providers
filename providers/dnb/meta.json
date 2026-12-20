@@ -1,0 +1,17 @@
+{
+  "name": "Deutsche Nationalbibliothek",
+  "description": "German national library catalogue (SRU). Built into CWA before 5.0.",
+  "languages": [
+    "de"
+  ],
+  "regions": [
+    "DE",
+    "AT",
+    "CH"
+  ],
+  "author": "Calibre-Web Automated contributors",
+  "homepage": "https://www.dnb.de",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_cwa": "5.0.0"
+}

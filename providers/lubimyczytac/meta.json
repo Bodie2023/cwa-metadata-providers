@@ -1,0 +1,15 @@
+{
+  "name": "LubimyCzytac.pl",
+  "description": "Polish book community. Built into CWA before 5.0.",
+  "languages": [
+    "pl"
+  ],
+  "regions": [
+    "PL"
+  ],
+  "author": "Calibre-Web Automated contributors",
+  "homepage": "https://lubimyczytac.pl",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_cwa": "5.0.0"
+}

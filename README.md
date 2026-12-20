@@ -20,10 +20,12 @@ providers/bokkilden/
   fixtures/          # the recorded responses
 ```
 
+The French, German, Czech, Chinese, Russian, Polish and Japanese providers here were built into CWA before 5.0 and moved out so a fresh install isn't full of sources most people never use. Installs that had one switched on get it from here automatically on upgrade.
+
 Rules:
 
 1. **One file.** `provider.py` subclasses `cps.services.Metadata.Metadata`, sets `__name__` and a unique `__id__` equal to the folder name, and implements `search(query, generic_cover, locale)` returning a list of `MetaRecord`.
-2. **Only libraries CWA already ships:** the standard library, `requests`, `lxml`, `beautifulsoup4`, `dateutil`. Nothing to pip install.
+2. **Only libraries CWA already ships:** the standard library, `requests`, `urllib3`, `lxml`, `beautifulsoup4`, `dateutil`, `html2text`, `markdown2`, `flask_babel`, `chardet`/`cchardet`. Nothing to pip install. From CWA itself, import only `cps.services.Metadata`, `cps.services.bookshop_metadata` (helpers for bookshop pages: schema.org parsing, ISBN and French dates), `cps.isoLanguages`, `cps.logger` and `cps.constants`; anything else in CWA can change without notice, and CI rejects it.
 3. **Be polite to the site.** Use timeouts (`requests.get(..., timeout=(5, 20))`), no more than a few requests per search, and respect the site's terms.
 4. **A recorded-response test.** `test_provider.py` replays saved HTML/JSON from `fixtures/` (for example with `requests-mock`), so CI never hits the site.
 5. **You maintain it.** If the site changes and the provider breaks, it's marked `broken` in the index (installs stay, but it's greyed out) until someone fixes it.
