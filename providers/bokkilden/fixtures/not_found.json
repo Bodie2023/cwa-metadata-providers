@@ -1,0 +1,5 @@
+{
+  "status": "feilet",
+  "feilkode": 1000,
+  "melding": "java.lang.IllegalStateException: Produkt med ISBN 9788205999999 var null."
+}
