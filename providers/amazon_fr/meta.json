@@ -1,6 +1,6 @@
 {
   "name": "Amazon.fr",
-  "description": "French Amazon store, with Place des Libraires as fallback. Built into CWA before 5.0.",
+  "description": "Retired: CWA 5 searches amazon.fr itself. Add it under Settings > Metadata > Amazon stores.",
   "languages": [
     "fr"
   ],
@@ -11,5 +11,7 @@
   "homepage": "https://www.amazon.fr",
   "version": "1.0.0",
   "api_version": 1,
-  "min_cwa": "5.0.0"
+  "min_cwa": "5.0.0",
+  "broken": true,
+  "broken_reason": "Retired. Add amazon.fr under Settings > Metadata > Amazon stores instead, then remove this one."
 }
