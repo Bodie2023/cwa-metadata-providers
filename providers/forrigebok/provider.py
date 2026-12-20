@@ -26,8 +26,16 @@ class ForrigeBok(Metadata):
     META_URL = "https://forrigebok.no/"
     BOOK_URL = "https://nestebok.no/verk/"
     SEARCH_URL = "https://forrigebok.no/api/v2023-01-12/works"
-    CONTACT_EMAIL_ENV = "FORRIGEBOK_CONTACT_EMAIL"
+    CONTACT_EMAIL_ENV = "FORRIGEBOK_CONTACT_EMAIL"  # still read when nothing is saved
     MAX_QUERY_LENGTH = 50
+    settings_help = ("Biblioteksentralen asks every client for a contact email, sent with each search. "
+                     "Their data is CC BY-NC 4.0: fine for a personal library.")
+    settings_link = "https://forrigebok.no/apidoc/v2023-01-12"
+    settings_fields = [
+        {"key": "contact_email", "label": "Contact email", "type": "text", "required": True,
+         "placeholder": "you@example.org",
+         "help": "Where Biblioteksentralen can reach you about your use of the API."},
+    ]
 
     def search(
         self, query: str, generic_cover: str = "", locale: str = "en"
@@ -35,12 +43,12 @@ class ForrigeBok(Metadata):
         if not self.active or not query:
             return []
 
-        # The API asks for a contact email. It comes from the environment rather than
-        # current_user, because ingest auto-fetch searches without a logged-in user.
-        contact_email = getenv(ForrigeBok.CONTACT_EMAIL_ENV, "").strip()
+        # The API asks for a contact email: one for the whole server (set in the provider's
+        # settings), since ingest auto-fetch searches without a logged-in user.
+        contact_email = (self.setting("contact_email") or getenv(ForrigeBok.CONTACT_EMAIL_ENV, "")).strip()
         if not contact_email:
-            log.warning("Forrigebok needs a contact email; set %s to enable results.",
-                        ForrigeBok.CONTACT_EMAIL_ENV)
+            log.warning("Forrigebok needs a contact email; add one in Settings > Metadata "
+                        "(the wrench next to Forrigebok).")
             return []
 
         isbn = isbn_from_query(query)

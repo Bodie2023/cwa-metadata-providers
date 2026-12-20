@@ -1,6 +1,6 @@
 {
   "name": "Forrigebok",
-  "description": "Norwegian library data from Biblioteksentralen (CC BY-NC 4.0): titles, authors, descriptions, covers, subjects. Needs a contact email in FORRIGEBOK_CONTACT_EMAIL.",
+  "description": "Norwegian library data from Biblioteksentralen (CC BY-NC 4.0): titles, authors, descriptions, covers, subjects. Needs a contact email, set from the wrench next to it in Settings > Metadata.",
   "languages": [
     "nb",
     "nn"

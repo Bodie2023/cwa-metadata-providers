@@ -5,6 +5,7 @@ from urllib.parse import parse_qs, urlparse
 import pytest
 import requests
 
+from cps.services import provider_settings
 from provider import ForrigeBok
 
 FIXTURES = Path(__file__).parent / "fixtures"
@@ -13,9 +14,17 @@ SNOMANNEN = json.loads((FIXTURES / "snomannen.json").read_text(encoding="utf-8")
 NO_WORKS = {"total": 0, "works": []}
 
 
+@pytest.fixture(autouse=True)
+def no_saved_settings(monkeypatch):
+    monkeypatch.delenv("FORRIGEBOK_CONTACT_EMAIL", raising=False)
+    provider_settings.set_values("forrigebok", {})
+    yield
+    provider_settings.set_values("forrigebok", {})
+
+
 @pytest.fixture
-def contact_email(monkeypatch):
-    monkeypatch.setenv("FORRIGEBOK_CONTACT_EMAIL", "books@example.org")
+def contact_email():
+    provider_settings.set_values("forrigebok", {"contact_email": "books@example.org"})
 
 
 def answer_with(requests_mock, payload):
@@ -30,22 +39,44 @@ def sent_params(requests_mock):
     return parse_qs(urlparse(requests_mock.last_request.url).query)
 
 
-def test_search_without_contact_email_skips_the_request(monkeypatch, requests_mock):
-    monkeypatch.delenv("FORRIGEBOK_CONTACT_EMAIL", raising=False)
+def test_search_without_contact_email_skips_the_request(requests_mock):
     answer_with(requests_mock, NO_WORKS)
 
     assert ForrigeBok().search("Snømannen") == []
     assert requests_mock.call_count == 0
 
 
-def test_search_sends_client_identifier_with_stripped_email(monkeypatch, requests_mock):
-    monkeypatch.setenv("FORRIGEBOK_CONTACT_EMAIL", "books@example.org\n")
+def test_search_sends_client_identifier_with_stripped_email(requests_mock):
+    provider_settings.set_values("forrigebok", {"contact_email": "books@example.org\n"})
     answer_with(requests_mock, NO_WORKS)
 
     ForrigeBok().search("Snømannen")
 
     sent = requests_mock.last_request.headers["client-identifier"]
     assert sent == "Calibre-Web Automated (books@example.org)"
+
+
+def test_environment_variable_still_works_when_nothing_is_saved(monkeypatch, requests_mock):
+    monkeypatch.setenv("FORRIGEBOK_CONTACT_EMAIL", "env@example.org")
+    answer_with(requests_mock, NO_WORKS)
+
+    ForrigeBok().search("Snømannen")
+
+    assert requests_mock.last_request.headers["client-identifier"] == "Calibre-Web Automated (env@example.org)"
+
+
+def test_saved_email_wins_over_the_environment(monkeypatch, requests_mock, contact_email):
+    monkeypatch.setenv("FORRIGEBOK_CONTACT_EMAIL", "env@example.org")
+    answer_with(requests_mock, NO_WORKS)
+
+    ForrigeBok().search("Snømannen")
+
+    assert requests_mock.last_request.headers["client-identifier"] == "Calibre-Web Automated (books@example.org)"
+
+
+def test_contact_email_is_a_required_setting():
+    field = next(f for f in ForrigeBok.settings_fields if f["key"] == "contact_email")
+    assert field["required"] is True and field["type"] == "text"
 
 
 def test_search_by_title_sends_truncated_query(requests_mock, contact_email):
