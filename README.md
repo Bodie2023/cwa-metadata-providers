@@ -29,6 +29,7 @@ Rules:
 3. **Be polite to the site.** Use timeouts (`requests.get(..., timeout=(5, 20))`), no more than a few requests per search, and respect the site's terms.
 4. **A recorded-response test.** `test_provider.py` replays saved HTML/JSON from `fixtures/` (for example with `requests-mock`), so CI never hits the site.
 5. **You maintain it.** If the site changes and the provider breaks, it's marked `broken` in the index (installs stay, but it's greyed out) until someone fixes it.
+6. **Retiring.** When CWA itself takes over a provider's job, set `"retired": "<what to use instead>"` in `meta.json`. It disappears from the install list, and installed copies show "now built in" with that text (no error).
 
 `meta.json`:
 

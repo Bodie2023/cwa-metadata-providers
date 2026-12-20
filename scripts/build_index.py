@@ -111,6 +111,7 @@ def main():
             "url": f"https://raw.githubusercontent.com/{REPO}/{args.commit}/providers/{pid}/provider.py",
             "sha256": hashlib.sha256(data).hexdigest(),
             "broken": bool(meta.get("broken", False)), "broken_reason": meta.get("broken_reason", ""),
+            "retired": meta.get("retired", ""),
         })
     if errors:
         print("\n".join(errors), file=sys.stderr)
