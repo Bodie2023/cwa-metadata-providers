@@ -1,0 +1,49 @@
+{
+  "status": "OK",
+  "melding": "OK",
+  "produktId": 14878540,
+  "harProduktbilde": true,
+  "produktdetaljer": {
+    "bokpost": {
+      "produktId": "14878540",
+      "isbn": "9788203362446",
+      "tittel": {
+        "urlencoded": "Sn%C3%B8mannen",
+        "content": "Snømannen"
+      },
+      "aktor": {
+        "rolle": "Forfatter",
+        "navn": "Jo Nesbø",
+        "biografi": "<p>Jo Nesbø er ...</p>"
+      },
+      "forlag": "Aschehoug",
+      "spraak": "Bokmål",
+      "utgivelsesaar": "2017",
+      "snittrating": "4.3",
+      "produktbeskrivelse": "Førstebetjent Harry Hole har mottatt et anonymt brev.",
+      "serie": {
+        "serietittel": {
+          "urlencoded": "Harry+Hole",
+          "content": "Harry Hole"
+        },
+        "serienummer": "7",
+        "serieId": "20001012105825_fridef"
+      },
+      "thema": [
+        {
+          "themaKode": "FH",
+          "content": "Thrillere"
+        },
+        {
+          "themaKode": "FFP",
+          "content": "Krim: politi"
+        },
+        {
+          "themaKode": "1DNN-NO-XS",
+          "content": "Oslo"
+        }
+      ],
+      "produktUrl": "/thrillere/snoemannen-jo-nesboe/produkt.do?produktId=14878540"
+    }
+  }
+}

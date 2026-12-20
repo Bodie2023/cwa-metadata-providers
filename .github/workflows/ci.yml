@@ -16,10 +16,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.13"
-      - name: CWA's Metadata class
-        run: |
-          git clone --depth 1 https://github.com/crocodilestick/Calibre-Web-Automated /tmp/cwa
-          scripts/make_stub.sh /tmp/cwa /tmp/stub
+      - name: CWA's Metadata class and test stand-ins
+        run: scripts/make_stub.sh /tmp/stub
       - run: pip install requests lxml beautifulsoup4 python-dateutil html2text markdown2 flask-babel pycountry pytest requests-mock
       - name: Validate providers
         run: PYTHONPATH=/tmp/stub python scripts/build_index.py --check

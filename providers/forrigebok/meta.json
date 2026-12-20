@@ -1,0 +1,18 @@
+{
+  "name": "Forrigebok",
+  "description": "Norwegian library data from Biblioteksentralen (CC BY-NC 4.0): titles, authors, descriptions, covers, subjects. Needs a contact email, set from the wrench next to it in Settings > Metadata.",
+  "languages": [
+    "nb",
+    "nn"
+  ],
+  "regions": [
+    "NO"
+  ],
+  "author": "Olen",
+  "homepage": "https://forrigebok.no",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_cwa": "5.0.0",
+  "broken": false,
+  "broken_reason": ""
+}

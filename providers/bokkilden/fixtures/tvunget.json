@@ -1,0 +1,58 @@
+{
+  "status": "OK",
+  "melding": "OK",
+  "produktId": 229498762,
+  "harProduktbilde": true,
+  "produktdetaljer": {
+    "bokpost": {
+      "produktId": "229498762",
+      "isbn": "9788205631724",
+      "tittel": {
+        "urlencoded": "Tvunget+til+taushet",
+        "content": "Tvunget til taushet"
+      },
+      "aktor": [
+        {
+          "rolle": "Forfatter",
+          "navn": "Camilla Läckberg"
+        },
+        {
+          "rolle": "Forfatter",
+          "navn": "Anna Bågstam"
+        },
+        {
+          "rolle": "Oversetter",
+          "navn": "Lars Nygaard"
+        }
+      ],
+      "forlag": "Gyldendal",
+      "spraak": "Bokmål",
+      "utgivelsesaar": "2026",
+      "snittrating": "5.0",
+      "produktbeskrivelse": "<p>Når Pauline Ek vender tilbake til jobben ...</p>",
+      "serie": {
+        "serietittel": {
+          "urlencoded": "Spesialenheten",
+          "content": "Spesialenheten"
+        },
+        "serienummer": "1",
+        "serieId": "20260821115634344"
+      },
+      "thema": [
+        {
+          "themaKode": "FFS",
+          "content": "Krim med kvinnelige hovedpersoner"
+        },
+        {
+          "themaKode": "1DNS-SE-AA",
+          "content": "Stockholm"
+        },
+        {
+          "themaKode": "5AG",
+          "content": "Interessealder: fra ca. 6 år"
+        }
+      ],
+      "produktUrl": "/krim-med-kvinnelige-hovedpersoner/tvunget-til-taushet-camilla-laeckberg/produkt.do?produktId=229498762"
+    }
+  }
+}

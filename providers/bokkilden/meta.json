@@ -1,0 +1,18 @@
+{
+  "name": "Bokkilden",
+  "description": "Norwegian bookshop, with data from Bokbasen: titles, authors, descriptions, covers, ISBNs, series, subjects",
+  "languages": [
+    "nb",
+    "nn"
+  ],
+  "regions": [
+    "NO"
+  ],
+  "author": "Olen",
+  "homepage": "https://www.bokkilden.no",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_cwa": "5.0.0",
+  "broken": false,
+  "broken_reason": ""
+}

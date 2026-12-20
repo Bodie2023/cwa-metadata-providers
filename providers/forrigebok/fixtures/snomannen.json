@@ -1,0 +1,50 @@
+{
+  "total": 1,
+  "works": [
+    {
+      "id": "1229429",
+      "simplifiedPresentationMetadata": {
+        "title": "Snømannen",
+        "subtitle": null,
+        "authors": [
+          "Jo Nesbø"
+        ],
+        "description": "Det er november og årets første snø har falt i Oslo.",
+        "coverImage": "https://media.aja.bs.no/work-cover/thumbnail.jpg",
+        "genre": [
+          "Krim",
+          "Romaner"
+        ],
+        "about": [
+          "Oslo",
+          "Harry Hole (fiktiv person)",
+          "Krim"
+        ],
+        "originalYear": "2007"
+      },
+      "publications": [
+        {
+          "id": "0520835",
+          "isbn": "9788203362446",
+          "title": "Snømannen",
+          "subtitle": null,
+          "coverImage": "https://media.aja.bs.no/edition-cover/thumbnail.jpg",
+          "datePublished": "2017",
+          "language": "Norsk (bokmål)",
+          "type": "bok"
+        },
+        {
+          "id": "0600001",
+          "isbn": "9780099520276",
+          "title": "The snowman",
+          "subtitle": null,
+          "coverImage": null,
+          "datePublished": "2010",
+          "language": "engelsk",
+          "type": "bok"
+        }
+      ],
+      "appealTerms": []
+    }
+  ]
+}
