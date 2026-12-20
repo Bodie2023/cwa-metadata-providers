@@ -1,0 +1,15 @@
+{
+  "name": "Place des Libraires",
+  "description": "French bookshop network. Built into CWA before 5.0.",
+  "languages": [
+    "fr"
+  ],
+  "regions": [
+    "FR"
+  ],
+  "author": "Calibre-Web Automated contributors",
+  "homepage": "https://www.placedeslibraires.fr",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_cwa": "5.0.0"
+}

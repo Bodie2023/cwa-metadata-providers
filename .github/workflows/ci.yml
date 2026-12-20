@@ -20,7 +20,7 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/crocodilestick/Calibre-Web-Automated /tmp/cwa
           scripts/make_stub.sh /tmp/cwa /tmp/stub
-      - run: pip install requests lxml beautifulsoup4 python-dateutil pytest requests-mock
+      - run: pip install requests lxml beautifulsoup4 python-dateutil html2text markdown2 flask-babel pycountry pytest requests-mock
       - name: Validate providers
         run: PYTHONPATH=/tmp/stub python scripts/build_index.py --check
       - name: Recorded-response tests

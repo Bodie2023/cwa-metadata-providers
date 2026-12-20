@@ -1,0 +1,15 @@
+{
+  "name": "AmazonJp",
+  "description": "Japanese Amazon store (amazon.co.jp). Built into CWA before 5.0.",
+  "languages": [
+    "ja"
+  ],
+  "regions": [
+    "JP"
+  ],
+  "author": "Calibre-Web Automated contributors",
+  "homepage": "https://www.amazon.co.jp",
+  "version": "1.0.0",
+  "api_version": 1,
+  "min_cwa": "5.0.0"
+}
