@@ -1,6 +1,6 @@
 # CWA metadata providers
 
-Extra metadata sources for [Calibre-Web Automated](https://github.com/crocodilestick/Calibre-Web-Automated), mostly for one country or language. CWA lists everything here under **Settings > Metadata > Community sources**, where an admin can install, update or remove them. No restart needed.
+Extra metadata sources for [Calibre-Web Automated](https://github.com/crocodilestick/Calibre-Web-Automated), mostly for one country or language. CWA lists everything here under **Settings > Metadata > Community providers**, where an admin can install, update or remove them. No restart needed.
 
 ## For users
 
