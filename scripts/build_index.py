@@ -22,7 +22,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ID_RE = re.compile(r"^[a-z][a-z0-9_]{1,39}$")
 REQUIRED = {"name": str, "description": str, "version": str, "author": str}
 # Third-party packages every CWA install has, plus CWA itself.
-ALLOWED_IMPORTS = {"requests", "urllib3", "lxml", "bs4", "dateutil", "html2text", "markdown2", "flask_babel",
+ALLOWED_IMPORTS = {"requests", "urllib3", "lxml", "bs4", "dateutil", "html2text", "markdown2", "babel", "flask_babel",
                    "chardet", "cchardet", "cps"}
 # The only CWA modules a provider may import: the rest of CWA can change without notice.
 ALLOWED_CPS = {"cps", "cps.logger", "cps.constants", "cps.isoLanguages", "cps.services.Metadata",
