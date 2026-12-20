@@ -4,7 +4,7 @@
     {
       "id": "amazon_fr",
       "name": "Amazon.fr",
-      "description": "Retired: CWA 5 searches amazon.fr itself. Add it under Settings > Metadata > Amazon stores.",
+      "description": "French Amazon store, with Place des Libraires as fallback. Built into CWA before 5.0.",
       "languages": [
         "fr"
       ],
@@ -16,10 +16,11 @@
       "version": "1.0.0",
       "api_version": 1,
       "min_cwa": "5.0.0",
-      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/8e8e7b759be9011628147a6336c22a64ddbb442e/providers/amazon_fr/provider.py",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/662698f875f07139ad222ff80dafa47839afd6ad/providers/amazon_fr/provider.py",
       "sha256": "d531a75899b586f7055c769eaeb89a91834fc6aab2a4158a90e74a1de06463c8",
-      "broken": true,
-      "broken_reason": "Retired. Add amazon.fr under Settings > Metadata > Amazon stores instead, then remove this one."
+      "broken": false,
+      "broken_reason": "",
+      "retired": "Amazon.fr is built into CWA 5: add it under Settings > Metadata > Amazon stores, then remove this one."
     },
     {
       "id": "amazonjp",
@@ -36,10 +37,11 @@
       "version": "1.0.0",
       "api_version": 1,
       "min_cwa": "5.0.0",
-      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/8e8e7b759be9011628147a6336c22a64ddbb442e/providers/amazonjp/provider.py",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/662698f875f07139ad222ff80dafa47839afd6ad/providers/amazonjp/provider.py",
       "sha256": "7853118958798d8ab31dfec47366449364d32279df606c9d1bd4d7cf28aabee9",
       "broken": false,
-      "broken_reason": ""
+      "broken_reason": "",
+      "retired": ""
     },
     {
       "id": "bnf",
@@ -56,10 +58,11 @@
       "version": "1.0.0",
       "api_version": 1,
       "min_cwa": "5.0.0",
-      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/8e8e7b759be9011628147a6336c22a64ddbb442e/providers/bnf/provider.py",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/662698f875f07139ad222ff80dafa47839afd6ad/providers/bnf/provider.py",
       "sha256": "21fb75a43a712654df145b884e5f83ab4bb1002f81d1674322ab106b5e85c8ff",
       "broken": false,
-      "broken_reason": ""
+      "broken_reason": "",
+      "retired": ""
     },
     {
       "id": "bokkilden",
@@ -77,10 +80,11 @@
       "version": "1.0.0",
       "api_version": 1,
       "min_cwa": "5.0.0",
-      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/8e8e7b759be9011628147a6336c22a64ddbb442e/providers/bokkilden/provider.py",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/662698f875f07139ad222ff80dafa47839afd6ad/providers/bokkilden/provider.py",
       "sha256": "c3fac0fd2bd7918d185a1363191ed84b13ce70060882af41e6194b7144acbac8",
       "broken": false,
-      "broken_reason": ""
+      "broken_reason": "",
+      "retired": ""
     },
     {
       "id": "databazeknih",
@@ -97,10 +101,11 @@
       "version": "1.0.0",
       "api_version": 1,
       "min_cwa": "5.0.0",
-      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/8e8e7b759be9011628147a6336c22a64ddbb442e/providers/databazeknih/provider.py",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/662698f875f07139ad222ff80dafa47839afd6ad/providers/databazeknih/provider.py",
       "sha256": "c153065bd0cb121811831b6cc53e9274d921d72093b55978336ae0348bc4fd32",
       "broken": false,
-      "broken_reason": ""
+      "broken_reason": "",
+      "retired": ""
     },
     {
       "id": "dnb",
@@ -119,10 +124,11 @@
       "version": "1.0.0",
       "api_version": 1,
       "min_cwa": "5.0.0",
-      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/8e8e7b759be9011628147a6336c22a64ddbb442e/providers/dnb/provider.py",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/662698f875f07139ad222ff80dafa47839afd6ad/providers/dnb/provider.py",
       "sha256": "c06f86999568082f9a56ca7f2baa28bc26ce9b1042c3f2dee99c48db432bb5aa",
       "broken": false,
-      "broken_reason": ""
+      "broken_reason": "",
+      "retired": ""
     },
     {
       "id": "douban",
@@ -139,10 +145,11 @@
       "version": "1.0.0",
       "api_version": 1,
       "min_cwa": "5.0.0",
-      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/8e8e7b759be9011628147a6336c22a64ddbb442e/providers/douban/provider.py",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/662698f875f07139ad222ff80dafa47839afd6ad/providers/douban/provider.py",
       "sha256": "33879b1f4b269364ce09594e634854e4896d172da12f2558995bf59a72b6c2d2",
       "broken": false,
-      "broken_reason": ""
+      "broken_reason": "",
+      "retired": ""
     },
     {
       "id": "forrigebok",
@@ -160,10 +167,11 @@
       "version": "1.0.0",
       "api_version": 1,
       "min_cwa": "5.0.0",
-      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/8e8e7b759be9011628147a6336c22a64ddbb442e/providers/forrigebok/provider.py",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/662698f875f07139ad222ff80dafa47839afd6ad/providers/forrigebok/provider.py",
       "sha256": "c6bfa1aee56abe8ade7f5197ca758932dc1357bb6c84981d24ffdcc075e43528",
       "broken": false,
-      "broken_reason": ""
+      "broken_reason": "",
+      "retired": ""
     },
     {
       "id": "leslibraires",
@@ -180,10 +188,11 @@
       "version": "1.0.0",
       "api_version": 1,
       "min_cwa": "5.0.0",
-      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/8e8e7b759be9011628147a6336c22a64ddbb442e/providers/leslibraires/provider.py",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/662698f875f07139ad222ff80dafa47839afd6ad/providers/leslibraires/provider.py",
       "sha256": "0c9fece3c37ab719e2dd34db8b22bc6f0fbec8e8bd146e84485e7ee32e0ff407",
       "broken": false,
-      "broken_reason": ""
+      "broken_reason": "",
+      "retired": ""
     },
     {
       "id": "leslibraires_ca",
@@ -200,10 +209,11 @@
       "version": "1.0.0",
       "api_version": 1,
       "min_cwa": "5.0.0",
-      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/8e8e7b759be9011628147a6336c22a64ddbb442e/providers/leslibraires_ca/provider.py",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/662698f875f07139ad222ff80dafa47839afd6ad/providers/leslibraires_ca/provider.py",
       "sha256": "0ebae99109cb547d0ecc15234f4e5a572e43fc9a028b89ae33033210a866fe39",
       "broken": false,
-      "broken_reason": ""
+      "broken_reason": "",
+      "retired": ""
     },
     {
       "id": "litres",
@@ -220,10 +230,11 @@
       "version": "1.0.0",
       "api_version": 1,
       "min_cwa": "5.0.0",
-      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/8e8e7b759be9011628147a6336c22a64ddbb442e/providers/litres/provider.py",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/662698f875f07139ad222ff80dafa47839afd6ad/providers/litres/provider.py",
       "sha256": "27229e518f71d5519a963cd57e3c535c9634eba8849e04cb20bf4a93716340e0",
       "broken": false,
-      "broken_reason": ""
+      "broken_reason": "",
+      "retired": ""
     },
     {
       "id": "lubimyczytac",
@@ -240,10 +251,11 @@
       "version": "1.0.0",
       "api_version": 1,
       "min_cwa": "5.0.0",
-      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/8e8e7b759be9011628147a6336c22a64ddbb442e/providers/lubimyczytac/provider.py",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/662698f875f07139ad222ff80dafa47839afd6ad/providers/lubimyczytac/provider.py",
       "sha256": "fd4d078246f484ddfa47186ac8b58c631d293fe4f510d7233353f4041995680d",
       "broken": false,
-      "broken_reason": ""
+      "broken_reason": "",
+      "retired": ""
     },
     {
       "id": "placedeslibraires",
@@ -260,10 +272,11 @@
       "version": "1.0.0",
       "api_version": 1,
       "min_cwa": "5.0.0",
-      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/8e8e7b759be9011628147a6336c22a64ddbb442e/providers/placedeslibraires/provider.py",
+      "url": "https://raw.githubusercontent.com/crocodilestick/cwa-metadata-providers/662698f875f07139ad222ff80dafa47839afd6ad/providers/placedeslibraires/provider.py",
       "sha256": "411a21420dfc67e6ef08ca399bda0cf233a1ee70ac2e569513f2977a916b8a61",
       "broken": false,
-      "broken_reason": ""
+      "broken_reason": "",
+      "retired": ""
     }
   ]
 }
